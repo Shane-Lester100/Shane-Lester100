@@ -1,0 +1,26 @@
+<div align="center">
+
+# Shane Lester
+
+**Data Analytics Director | Pricing & Billing Analytics | Data Quality & Reconciliation | AI Products**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fshane--l-0A66C2)](https://www.linkedin.com/in/shane-l)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+
+</div>
+
+I lead the product and analytics team our business relies on to understand its own economics. I also manage the codebase behind that work: a suite of analytical products, apps and dashboards that my team builds and runs. More and more of our knowledge now lives in the AI products we're building, grounded in statistical modeling and traceable back to the source data.
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [Multi-agent quoting and inventory system](https://github.com/Shane-Lester100/multi-agent-quoting-system) | Turns free-text quote requests into priced quotes and booked sales. No model answer reaches the ledger until it passes a schema, catalog or label check. |
+| [Trip-planning agent that can't finish until its evaluations pass](https://github.com/Shane-Lester100/trip-planning-agent-evals) | An LLM agent whose plan must pass seven automated checks, two of them LLM judges, before it can finish. |
+| [Customer segmentation on 890,000 records](https://github.com/Shane-Lester100/customer-segmentation-pipeline) | A reusable cleaning, PCA and k-means pipeline that finds which population segments customers over-index on. |
+| [Computer vision: build vs. buy](https://github.com/Shane-Lester100/cv-build-vs-buy) | Three PyTorch models on CIFAR-10. My custom CNN reached 69.6% against a 70% vendor benchmark. |
+| [Software-defined networking simulation](https://github.com/Shane-Lester100/Software-Defined-Networking-Controller-for-Ad-Hoc-Networks-Simulation) | Routing for ad hoc networks, with a Python engine, Django API, React dashboard and an accompanying paper. |
+| [Redis-style key-value store with failover](https://github.com/Shane-Lester100/Redis-Like-Key-Value-Database-Clone) | A key-value store in Go with primary-backup failover, tested against 21 failure scenarios. |
+| [Automated Archive Search](https://github.com/Shane-Lester100/Automated-Archive-Search) | A PySpark TF-IDF pipeline that finds the terms most related to any search word across large text archives. |

@@ -15,16 +15,28 @@ I lead the product and analytics team our business relies on to understand its o
 
 ## Projects
 
+### AI and machine learning
+
 | Project | What it does |
 |---|---|
 | [Multi-agent quoting and inventory system](https://github.com/Shane-Lester100/multi-agent-quoting-system) | Turns free-text quote requests into priced quotes and booked sales. No model answer reaches the ledger until it passes a schema, catalog or label check. |
 | [Trip-planning agent that can't finish until its evaluations pass](https://github.com/Shane-Lester100/trip-planning-agent-evals) | An LLM agent whose plan must pass seven automated checks, two of them LLM judges, before it can finish. |
-| [Customer segmentation on 890,000 records](https://github.com/Shane-Lester100/customer-segmentation-pipeline) | A reusable cleaning, PCA and k-means pipeline that finds which population segments customers over-index on. |
 | [Computer vision: build vs. buy](https://github.com/Shane-Lester100/cv-build-vs-buy) | Three PyTorch models on CIFAR-10. My custom CNN reached 69.6% against a 70% vendor benchmark. |
-| [Predicting marital status from health records](https://github.com/Shane-Lester100/Predicting-Marital-Status-Machine-Learning) | Logistic regression vs. random forest: 86.3% accuracy against a 74.3% baseline, plus a 2026 re-check of my own results. |
+| [Customer segmentation on 890,000 records](https://github.com/Shane-Lester100/customer-segmentation-pipeline) | A reusable cleaning, PCA and k-means pipeline that finds which population segments customers over-index on. |
+
+### Systems and data engineering
+
+| Project | What it does |
+|---|---|
 | [Fault-tolerant MapReduce in Go](https://github.com/Shane-Lester100/Micro-Map-Reduce) | A MapReduce master that finishes the job correctly while workers keep crashing, with liveness checks, output checks and re-queued work. |
 | [Redis-style key-value store with failover](https://github.com/Shane-Lester100/Redis-Like-Key-Value-Database-Clone) | A key-value store in Go with primary-backup failover, tested against 21 failure scenarios. |
-| [Software-defined networking simulation](https://github.com/Shane-Lester100/Software-Defined-Networking-Controller-for-Ad-Hoc-Networks-Simulation) | Routing for ad hoc networks, with a Python engine, Django API, React dashboard and an accompanying paper. |
 | [Automated Archive Search](https://github.com/Shane-Lester100/Automated-Archive-Search) | A PySpark TF-IDF pipeline that finds the terms most related to any search word across large text archives. |
+| [Software-defined networking simulation](https://github.com/Shane-Lester100/Software-Defined-Networking-Controller-for-Ad-Hoc-Networks-Simulation) | Routing for ad hoc networks, with a Python engine, Django API, React dashboard and an accompanying paper. |
 | [Six Degrees: a professional network graph](https://github.com/Shane-Lester100/Six-Degrees-Of-Separation) | A Python CLI that loads people, skills and organizations into Neo4j and MongoDB and recommends who to meet. |
+
+### Early projects
+
+| Project | What it does |
+|---|---|
+| [Predicting marital status from health records](https://github.com/Shane-Lester100/Predicting-Marital-Status-Machine-Learning) | Logistic regression vs. random forest: 86.3% accuracy against a 74.3% baseline, plus a 2026 re-check of my own results. |
 | [Research harness (prev. Virtual Intern)](https://github.com/Shane-Lester100/virtual-intern-research-harness) | A 2018 research bot: site-scoped search, page checks and a MySQL store around a placeholder analysis step. The harness, built before the model. |

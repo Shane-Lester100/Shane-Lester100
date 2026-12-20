@@ -23,7 +23,7 @@ I lead the product and analytics team our business relies on to understand its o
 | [Trip-planning agent that checks its own work](https://github.com/Shane-Lester100/trip-planning-agent-evals) | An LLM agent revises a trip plan against seven checks, five in code and two LLM judges, until it passes. |
 | [Agentic RAG with a retrieval relevance judge](https://github.com/Shane-Lester100/agentic-rag-relevance-judge) | An agent that checks whether its retrieved documents can answer the question before using them, and falls back to web search when they can't (the corrective-RAG pattern). |
 | [Computer vision: build vs. buy](https://github.com/Shane-Lester100/cv-build-vs-buy) | Three PyTorch models on CIFAR-10. My custom CNN reached 69.6% against a 70% vendor benchmark, and a pretrained ResNet-18 reached 85.9% once its setup was fixed. |
-| [Finding Donors: income classifier](https://github.com/Shane-Lester100/finding-donors-classifier) | Predicts who earns over $50K from 1994 Census data. A tuned decision tree reaches 85.3% accuracy as submitted, and 85.5% after a small tuning fix, against a 75.2% majority-class baseline. |
+| [Finding Donors: income classifier](https://github.com/Shane-Lester100/finding-donors-classifier) | Predicts who earns over $50K from 1994 Census data. A tuned decision tree reaches 85.5% accuracy against a 75.2% majority-class baseline. |
 | [Customer segmentation](https://github.com/Shane-Lester100/customer-segmentation-pipeline) | PCA and k-means on demographic data for about 890,000 people, to find which population segments a mail-order company's customers over-index on. |
 
 ### Systems and data engineering

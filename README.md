@@ -40,5 +40,5 @@ I lead the product and analytics team our business relies on to understand its o
 
 | Project | What it does |
 |---|---|
-| [Predicting marital status from health records](https://github.com/Shane-Lester100/Predicting-Marital-Status-Machine-Learning) | Logistic regression vs. random forest: 86.3% accuracy against a 74.3% baseline, plus a 2026 re-check of my own results. |
+| [Predicting marital status from health records](https://github.com/Shane-Lester100/Predicting-Marital-Status-Machine-Learning) | Logistic regression vs. random forest: 86.3% accuracy against a 74.3% baseline. |
 | [Research harness (prev. Virtual Intern)](https://github.com/Shane-Lester100/virtual-intern-research-harness) | A 2018 research bot: site-scoped search, page checks and a MySQL store around a placeholder analysis step. The harness, built before the model. |

@@ -19,9 +19,11 @@ I lead the product and analytics team our business relies on to understand its o
 
 | Project | What it does |
 |---|---|
-| [Multi-agent quoting and inventory system](https://github.com/Shane-Lester100/multi-agent-quoting-system) | Turns free-text quote requests into priced quotes and booked sales. No model answer reaches the ledger until it passes a schema, catalog or label check. |
-| [Trip-planning agent that can't finish until its evaluations pass](https://github.com/Shane-Lester100/trip-planning-agent-evals) | An LLM agent whose plan must pass seven automated checks, two of them LLM judges, before it can finish. |
-| [Computer vision: build vs. buy](https://github.com/Shane-Lester100/cv-build-vs-buy) | Three PyTorch models on CIFAR-10. My custom CNN reached 69.6% against a 70% vendor benchmark. |
+| [Orchestrated multi-agent workflow](https://github.com/Shane-Lester100/multi-agent-quoting-system) | A deterministic Python orchestrator runs three LLM agents with narrow tools, typed shared state and a parallel quote-and-sale step. No model answer reaches the ledger until it passes a schema, catalog or label check. |
+| [Evaluation-gated agent](https://github.com/Shane-Lester100/trip-planning-agent-evals) | An LLM agent that revises its plan against seven checks, five in code and two LLM judges, which it runs as a tool. Its prompt says to finish only after they all pass. |
+| [Agentic RAG with a retrieval relevance judge](https://github.com/Shane-Lester100/agentic-rag-relevance-judge) | An agent that checks whether its retrieved documents can answer the question before using them, and falls back to web search when they can't (the corrective-RAG pattern). Runs offline. |
+| [Computer vision: build vs. buy](https://github.com/Shane-Lester100/cv-build-vs-buy) | Three PyTorch models on CIFAR-10. My custom CNN reached 72.1% against a 70% vendor benchmark, and a corrected, fine-tuned ResNet-18 reached 93.1%. |
+| [Finding Donors: income classifier](https://github.com/Shane-Lester100/finding-donors-classifier) | Predicts who earns over $50K from 1994 Census data. A tuned decision tree reaches 85.3% accuracy against a 75.6% majority-class baseline. |
 | [Customer segmentation on 890,000 records](https://github.com/Shane-Lester100/customer-segmentation-pipeline) | A reusable cleaning, PCA and k-means pipeline that finds which population segments customers over-index on. |
 
 ### Systems and data engineering
